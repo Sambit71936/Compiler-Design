@@ -13,5 +13,5 @@ NFA → DFA
 Ambiguity checking
 
 
-Parsing (LL, LR)
+Parsing (LL, LR) 
 
